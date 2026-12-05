@@ -1,0 +1,12 @@
+{
+  "name": "flight-sim-relay",
+  "version": "1.0.0",
+  "description": "WebSocket room relay server for Godot 4 Flight Simulator",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
