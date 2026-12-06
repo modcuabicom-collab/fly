@@ -53,6 +53,11 @@ wss.on("connection", (ws) => {
       data.id = ws.peerId;
       broadcastToRoom(ws.roomCode, ws, data);
     }
+
+    if (data.type === "voice" && ws.roomCode) {
+      data.id = ws.peerId;
+      broadcastToRoom(ws.roomCode, ws, data);
+    }
   });
 
   ws.on("close", () => {
